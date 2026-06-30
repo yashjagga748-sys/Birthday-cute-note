@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Doctor Sahiba 🌸</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:linear-gradient(135deg,#ffe4ef,#fff7e8,#eef8ff);display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden}
+.card{width:92%;max-width:430px;background:rgba(255,255,255,.95);border-radius:24px;padding:28px;text-align:center;box-shadow:0 15px 35px rgba(0,0,0,.18)}
+.page{display:none}.page.active{display:block;animation:fade .7s}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+h1{color:#ff4f87;margin-bottom:10px}
+h2{color:#555;margin-bottom:15px}
+p{line-height:1.8;color:#555;font-size:16px}
+button{margin-top:20px;background:#ff4f87;color:#fff;border:none;padding:12px 28px;border-radius:30px;font-size:16px;cursor:pointer}
+.f{position:fixed;top:-20px;font-size:22px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="page active">
+<h1>🎂 Happy Birthday</h1>
+<h2>Doctor Sahiba 🌸</h2>
+<p>Aaj ka din sirf aapka hai... ✨<br><br>
+Dil se dua hai ki aap hamesha smile karti raho, har sapna pura ho aur har naya din khushiyan lekar aaye. 💖<br><br>
+Is baar sirf Happy Birthday bolne ke bajay ek chhota sa surprise banaya hai. 😊</p>
+<button onclick="next()">Continue 🌸</button>
+</div>
+
+<div class="page">
+<h1>🌷 A Small Message</h1>
+<p>Kuch log bina zyada baat kiye bhi apni ek alag si jagah bana lete hain... 🤍<br><br>
+Aap unhi logon me se ek ho.<br><br>
+Aapki simplicity, kindness aur dedication genuinely achhi lagti hai. 🩺✨</p>
+<button onclick="next()">Next 💌</button>
+</div>
+
+<div class="page">
+<h1>💖 One More Thing</h1>
+<p>Ye webpage sirf HTML se nahi bana... 😄<br><br>
+Isme thoda sa time, thodi si mehnat aur bahut saari good wishes chhupi hui hain. 🌸<br><br>
+Bas hamesha khush rehna aur apne sapno ko kabhi mat chhodna.</p>
+<button onclick="next()">Last Page 🎁</button>
+</div>
+
+<div class="page">
+<h1>🎉 Once Again...</h1>
+<h2>Happy Birthday Doctor Sahiba 🌸</h2>
+<p>May God bless you with happiness, success, good health and endless smiles. 😊<br><br>
+Thank you for reading till the end.<br><br>
+Keep Smiling... Keep Shining... ✨<br><br>
+<b>— From Yash 🤍</b></p>
+</div>
+</div>
+
+<script>
+let i=0,p=document.querySelectorAll('.page');
+function next(){p[i].classList.remove('active');i=Math.min(i+1,p.length-1);p[i].classList.add('active');}
+const e=["🌸","💖","✨","🎈","🎉"];
+setInterval(()=>{let d=document.createElement('div');d.className='f';d.textContent=e[Math.floor(Math.random()*e.length)];
+d.style.left=Math.random()*100+'vw';d.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),6000)},250);
+</script>
+</body>
+</html>
